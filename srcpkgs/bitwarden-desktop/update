@@ -1,0 +1,2 @@
+site="https://github.com/bitwarden/clients/releases"
+pattern="desktop-v\K[0-9.]*$"

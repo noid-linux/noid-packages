@@ -1,0 +1,2 @@
+site="https://github.com/FreeTubeApp/FreeTube/tags"
+pattern="refs/tags/v\K.*(?=.tar.gz)"

@@ -1,0 +1,2 @@
+distfiles="https://github.com/tutao/tutanota/releases"
+pattern="tutanota-desktop-release-\K.*"
