@@ -26,6 +26,4 @@ sed -i ../void-packages/etc/xbps.d/repos-remote.conf \
 	-e "1i repository=https://github.com/noid-linux/xbps-repo/releases/download/dinit" \
 	-e "1i repository=https://github.com/noid-linux/xbps-repo/releases/download/nonfree"
 
-sed -i \
-	's/= "base-files" ]/= "base-files" ] || [ "${pkgname}" = "noid-base-files" ]/' \
-	../void-packages/common/hooks/pre-pkg/99-pkglint.sh
+patch -d ../void-packages -p1 < common/natalie/noid-base-files.patch

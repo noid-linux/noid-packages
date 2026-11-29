@@ -23,7 +23,7 @@ jobs:
           sed -i 's|repo-default|repo-ci|g' /etc/xbps.d/*-repository-*.conf
           # install dependencies
           xbps-install -Syu xbps && xbps-install -yu &&
-          xbps-install -y sudo bash grep curl git fd ripgrep
+          xbps-install -y sudo bash grep curl git fd ripgrep patch
           # ensure bash is available
           if ! bash -c true; then
             echo "::error title=Failed to set up build environment::Bash was not found. Re-run this job."
