@@ -1,0 +1,24 @@
+diff --git a/package.json b/package.json
+index 8292dd80..6a13a747 100644
+--- a/package.json
++++ b/package.json
+@@ -51,14 +51,14 @@
+ 		"files": [
+ 			"!**/node_modules/electron-color-picker/library/darwin/**/*",
+ 			"!**/node_modules/electron-color-picker/library/linux/**/*",
+-			"assets/",
+-			"build/",
+-			"css/",
+-			"font/",
++			"assets/**/*",
++			"build/**/*",
++			"css/**/*",
++			"font/**/*",
+ 			"dist/bundle.js",
+ 			"dist/bundle.js.map",
+ 			"lib/gif.worker.js",
+-			"electron/",
++			"electron/**/*",
+ 			"index.html",
+ 			"package.json",
+ 			"favicon.png",

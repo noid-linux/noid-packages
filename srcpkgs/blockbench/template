@@ -1,11 +1,9 @@
 # Template file for 'blockbench'
 pkgname=blockbench
-version=5.2.2
+version=5.2.4
 revision=1
 _electronver=35
-archs="x86_64"
-hostmakedepends="nodejs"
-makedepends="electron${_electronver}-devel"
+hostmakedepends="nodejs electron-tasje"
 depends="electron${_electronver}"
 short_desc="Low poly 3D model editor"
 maintainer="Naz <ndpm13@ch-naseem.com>"
@@ -13,28 +11,36 @@ license="GPL-3.0-or-later"
 homepage="https://www.blockbench.net/"
 changelog="https://github.com/JannisX11/blockbench/releases"
 distfiles="https://github.com/JannisX11/blockbench/archive/refs/tags/v${version}.tar.gz"
-checksum=a87d035f8aa62130c8b4ddb686dd0c84492abc16526c44719424adb910eb3f83
+checksum=141c120e6a8a11e955e6f974541d64b8b68c63bdd15ddf9233a61d8f065e37c6
 repository=noid-main
+
+post_extract() {
+	rm build/*.icns
+}
 
 pre_build() {
 	npm ci
 }
 
 do_build() {
-	npm run publish-linux -- --x64 --linux --dir \
-		-c.electronVersion="$(cat /usr/lib/electron${_electronver}/version)" \
-		-c.electronDist="/usr/lib/electron${_electronver}"
+	npm uninstall electron-color-picker
+	npm run build-electron
+
+	tasje pack
 }
 
 do_install() {
 	vmkdir usr/lib/${pkgname}
-	vcopy dist-electron/linux-unpacked/resources usr/lib/${pkgname}
+	vcopy dist-electron/resources usr/lib/${pkgname}
 
 	sed "s/@electronver@/${_electronver}/g" ${FILESDIR}/${pkgname}.sh > ${TMPDIR}/${pkgname}.sh
 	vbin ${TMPDIR}/${pkgname}.sh ${pkgname}
 
-	vinstall ${FILESDIR}/${pkgname}.desktop 644 usr/share/applications
-	vinstall icon.png 644 usr/share/pixmaps ${pkgname}.png
+	for res in $(< dist-electron/icons/size-list); do
+		vinstall dist-electron/icons/${res}.png 644 \
+			usr/share/icons/hicolor/${res}/apps Blockbench.png
+	done
 
-	rm -f ${DESTDIR}/usr/lib/${pkgname}/resources/app-update.yml
+	vinstall dist-electron/net.blockbench.blockbench 644 \
+			 usr/share/applications net.blockbench.blockbench.desktop
 }

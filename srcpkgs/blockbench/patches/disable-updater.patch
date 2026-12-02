@@ -1,0 +1,48 @@
+diff --git a/electron/main.js b/electron/main.js
+index 4538a633..9b3d7a23 100644
+--- a/electron/main.js
++++ b/electron/main.js
+@@ -8,7 +8,6 @@ import fs from 'node:fs'
+ const require = createRequire(import.meta.url)
+ const __dirname = path.dirname(fileURLToPath(import.meta.url))
+ 
+-const { autoUpdater } = require('electron-updater');
+ const remote = require('@electron/remote/main')
+ remote.initialize();
+ 
+@@ -294,35 +293,6 @@ app.on('ready', () => {
+ 
+ 			console.log('[Blockbench] App launched in development mode')
+ 	
+-		} else {
+-	
+-			autoUpdater.autoInstallOnAppQuit = true;
+-			autoUpdater.autoDownload = false;
+-			if (LaunchSettings.get('update_to_prereleases') === true) {
+-				autoUpdater.allowPrerelease = true;
+-				//autoUpdater.channel = 'beta';
+-			}
+-	
+-			autoUpdater.on('update-available', (a) => {
+-				console.log('update-available', a)
+-				ipcMain.on('allow-auto-update', () => {
+-					autoUpdater.downloadUpdate()
+-				})
+-				if (!orig_win.isDestroyed()) orig_win.webContents.send('update-available', a);
+-			})
+-			autoUpdater.on('update-downloaded', (a) => {
+-				console.log('update-downloaded', a)
+-				if (!orig_win.isDestroyed()) orig_win.webContents.send('update-downloaded', a)
+-			})
+-			autoUpdater.on('error', (a) => {
+-				console.log('update-error', a)
+-				if (!orig_win.isDestroyed()) orig_win.webContents.send('update-error', a)
+-			})
+-			autoUpdater.on('download-progress', (a) => {
+-				console.log('update-progress', a)
+-				if (!orig_win.isDestroyed()) orig_win.webContents.send('update-progress', a)
+-			})
+-			autoUpdater.checkForUpdates().catch(err => {})
+ 		}
+ 	})
+ })
