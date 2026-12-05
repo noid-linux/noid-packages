@@ -1,6 +1,6 @@
 # Template file for 'rustdesk'
 pkgname=rustdesk
-version=1.5.3
+version=1.5.4
 revision=1
 archs="x86_64"
 depends="xdotool libva libvdpau"
@@ -11,9 +11,10 @@ homepage="https://rustdesk.com/"
 changelog="https://github.com/rustdesk/rustdesk/releases"
 distfiles="https://github.com/rustdesk/rustdesk/releases/download/${version}/rustdesk-${version}-x86_64.deb
  https://github.com/rustdesk/rustdesk/raw/refs/heads/master/LICENCE>LICENSE"
-checksum="81096d2f65fd43352540c351bca15bb0712a2a6f9efa4c95e9fff25cb97b3b81
+checksum="a211bbc1bc90c613fc337d3d93030f0e922a37bb6c53126f3a36a3c678f0a696
  8486a10c4393cee1c25392769ddd3b2d6c242d6ec7928e1414efff7dfb2f07ef"
 skip_extraction="LICENSE"
+noshlibprovides=yes
 nostrip=yes
 repository=noid-main
 
@@ -24,6 +25,8 @@ do_install() {
 	mv usr/share/${pkgname}/${pkgname} opt/${pkgname}
 	mv usr/share/${pkgname}/lib opt/${pkgname}
 	mv usr/share/${pkgname}/data opt/${pkgname}
+
+	rm -rf lib
 
 	# TODO: add runit init script
 	rm -rf usr/share/rustdesk/files/systemd
