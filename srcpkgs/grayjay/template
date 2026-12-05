@@ -1,6 +1,6 @@
 # Template file for 'grayjay'
 pkgname=grayjay
-version=20
+version=25
 revision=1
 archs="x86_64"
 depends="vulkan-loader"
@@ -11,7 +11,7 @@ homepage="https://grayjay.app/desktop/"
 changelog="https://gitlab.futo.org/videostreaming/Grayjay.Desktop/-/tags"
 distfiles="https://updater.grayjay.app/Apps/Grayjay.Desktop/${version}/Grayjay.Desktop-linux-x64-v${version}.zip
  https://gitlab.futo.org/videostreaming/Grayjay.Desktop/-/raw/${version}/LICENSE.md"
-checksum="cf35fbd4adb19b4a65bc7095dbc28648c4e024438d2cf77078b3fee3a14f9b30
+checksum="18ccf42faaa11f9752d7613ad89c3fe80c5afdf0402814221a0e166ea2e54e6b
  4d8522558ced82190b4b7e2d86d0955e4dc910d0fbb8eb2f01eed7cacd4f94ef"
 skip_extraction="LICENSE.md"
 nostrip=yes
