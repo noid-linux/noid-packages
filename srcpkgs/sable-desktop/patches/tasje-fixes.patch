@@ -1,0 +1,15 @@
+diff --git a/electron/electron-builder.yml b/electron/electron-builder.yml
+index 953426a40..0cd643021 100644
+--- a/electron/electron-builder.yml
++++ b/electron/electron-builder.yml
+@@ -20,10 +20,6 @@ extraResources:
+       - '**/*'
+       - '!**/*.map'
+       - '!**/sable_wasm_bg-*.wasm'
+-  - from: ../src-tauri/icons/icon.png
+-    to: sable-tray.png
+-  - from: ../src-tauri/icons/icon.ico
+-    to: sable-tray.ico
+ 
+ npmRebuild: false
+ afterPack: ./after-pack.mjs
