@@ -1,24 +1,23 @@
 # Template file for 'librewolf'
 pkgname=librewolf
-version=161.0+1
+version=162.0+1
 revision=1
-_version="${version%+*}-${version#*+}"
 archs="x86_64"
 depends="desktop-file-utils hicolor-icon-theme pciutils"
 short_desc="Fork of Firefox, focused on privacy, security and freedom"
 maintainer="Naz <ndpm13@ch-naseem.com>"
 license="MPL-2.0"
 homepage="https://librewolf.net/"
-_base_url="https://codeberg.org/api/packages/librewolf/generic/librewolf/${_version}"
-distfiles="${_base_url}/librewolf-${_version}-linux-x86_64-package.tar.xz
- https://codeberg.org/librewolf/source/archive/${_version}.tar.gz"
-checksum="31f98e07dc80a5bfc04ed5c8337d1e808e51b79fd1c627343ea2c5aedf752279
- 29e1697fe7866bfec67f4537168dac4893cf304bb5215956195f070410d396d6"
-skip_extraction="${_version}.tar.gz"
+_base_url="https://codeberg.org/api/packages/librewolf/generic/librewolf/${version/+/-}"
+distfiles="${_base_url}/librewolf-${version/+/-}-linux-x86_64-package.tar.xz
+ https://codeberg.org/librewolf/source/archive/${version/+/-}.tar.gz"
+checksum="ad4f4eacec638b978f1b664bfe20557b9f5126ba3cdf24c39b06f67963c2d4b5
+ 818d3c55b9c50b4554801d9c8c0a3ec163f7bdceba77e01586ad426e46310597"
+skip_extraction="${version/+/-}.tar.gz"
 repository=noid-main
 
 post_extract() {
-	vsrcextract -C source "${_version}.tar.gz"
+	vsrcextract -C source "${version/+/-}.tar.gz"
 }
 
 do_install() {
