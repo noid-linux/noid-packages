@@ -1,6 +1,6 @@
 # Template file for 'bitwarden-desktop'
 pkgname=bitwarden-desktop
-version=2026.11.0
+version=2026.11.1
 revision=1
 _electronver=35
 archs="x86_64"
@@ -14,7 +14,7 @@ license="GPL-3.0-only"
 homepage="https://bitwarden.com/"
 changelog="https://github.com/bitwarden/clients/releases"
 distfiles="https://github.com/bitwarden/clients/archive/refs/tags/desktop-v${version}.tar.gz"
-checksum=3063af17647e0b153421586d2be2667dad0a388c76e3d4277754e3282a114a2c
+checksum=308b4720051ac5787fe2223afecb217c8b62055df39ea0b2fd9af5d6e45a9001
 noshlibprovides=yes
 repository=noid-main
 
