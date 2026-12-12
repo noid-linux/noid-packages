@@ -1,16 +1,15 @@
 # Template file for 'ungoogled-chromium'
 pkgname=ungoogled-chromium
-version=158.0.8127.107+1
+version=159.0.8154.58+1
 revision=1
-_version="${version%+*}-${version#*+}"
 short_desc="Lightweight approach to removing Google web service dependency"
 maintainer="Naz <ndpm13@ch-naseem.com>"
 license="BSD-3-Clause"
 _slug="ungoogled-software/ungoogled-chromium"
 homepage="https://github.com/ungoogled-software/ungoogled-chromium"
-distfiles="https://github.com/${_slug}-portablelinux/releases/download/${_version}/${pkgname}-${_version}-x86_64_linux.tar.xz
- https://raw.githubusercontent.com/${_slug}/refs/tags/${_version}/LICENSE"
-checksum="d8517fb1733bad72ab869586e5c0ccd20c92dd4c87c0c53a7c39bd0c76f824c2
+distfiles="https://github.com/${_slug}-portablelinux/releases/download/${version/+/-}/${pkgname}-${version/+/-}-x86_64_linux.tar.xz
+ https://raw.githubusercontent.com/${_slug}/refs/tags/${version/+/-}/LICENSE"
+checksum="9f10b883d8f41f148e46afbf8ef6d4e3a4d9300fdeed9b36e0acfe6306f07f6f
  78bc4abfc3e5606b5b88c3cb9409a3250a7f64cffe704bef0563e11910a29189"
 skip_extraction="LICENSE"
 nostrip=yes
