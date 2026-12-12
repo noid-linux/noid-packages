@@ -1,5 +1,5 @@
 diff --git a/bottles/frontend/meson.build b/bottles/frontend/meson.build
-index 6ff7c01..c26ea0b 100644
+index 6ff7c011..c26ea0b9 100644
 --- a/bottles/frontend/meson.build
 +++ b/bottles/frontend/meson.build
 @@ -23,12 +23,6 @@ params_file = configure_file(
@@ -16,7 +16,7 @@ index 6ff7c01..c26ea0b 100644
    '__init__.py',
    'main.py',
 diff --git a/bottles/frontend/utils/autostart.py b/bottles/frontend/utils/autostart.py
-index 369f964..acb73fb 100644
+index 369f9646..acb73fbd 100644
 --- a/bottles/frontend/utils/autostart.py
 +++ b/bottles/frontend/utils/autostart.py
 @@ -21,7 +21,7 @@ def set_autostart_enabled(
@@ -29,7 +29,7 @@ index 369f964..acb73fb 100644
      if not sandboxed:
          callback(ManagerUtils.set_autostart_entry(enabled))
 diff --git a/bottles/frontend/views/bottle_details.py b/bottles/frontend/views/bottle_details.py
-index dfeec4e..300978f 100644
+index 5f09f2fb..bdf03e68 100644
 --- a/bottles/frontend/views/bottle_details.py
 +++ b/bottles/frontend/views/bottle_details.py
 @@ -21,7 +21,7 @@ from datetime import datetime
@@ -41,7 +41,7 @@ index dfeec4e..300978f 100644
  
  from bottles.backend.managers.backup import BackupManager
  from bottles.backend.models.config import BottleConfig
-@@ -727,20 +727,17 @@ class BottleView(Adw.PreferencesPage):
+@@ -731,20 +731,17 @@ class BottleView(Adw.Bin):
              dialog.connect("response", execute)
              dialog.show()
  
@@ -74,19 +74,19 @@ index dfeec4e..300978f 100644
              show_chooser()
  
 diff --git a/bottles/frontend/views/bottle_preferences.py b/bottles/frontend/views/bottle_preferences.py
-index 0254eb9..d57e919 100644
+index cbba66c8..f01462ab 100644
 --- a/bottles/frontend/views/bottle_preferences.py
 +++ b/bottles/frontend/views/bottle_preferences.py
-@@ -20,7 +20,7 @@ import os
+@@ -19,7 +19,7 @@ import os
  import re
  from gettext import gettext as _
  
--from gi.repository import Adw, Gdk, Gtk, Xdp
-+from gi.repository import Adw, Gdk, Gtk
+-from gi.repository import Adw, Gdk, Gio, GObject, Gtk, Xdp
++from gi.repository import Adw, Gdk, Gio, GObject, Gtk
  
  from bottles.backend.globals import (
      gamemode_available,
-@@ -185,7 +185,7 @@ class PreferencesView(Adw.PreferencesPage):
+@@ -205,7 +205,7 @@ class PreferencesView(Adw.PreferencesPage):
                  )
              )
  
@@ -96,7 +96,7 @@ index 0254eb9..d57e919 100644
  
          _not_available = _("This feature is unavailable on your system.")
 diff --git a/bottles/frontend/views/list.py b/bottles/frontend/views/list.py
-index 689d023..6e437ba 100644
+index b806609d..32b63d52 100644
 --- a/bottles/frontend/views/list.py
 +++ b/bottles/frontend/views/list.py
 @@ -19,7 +19,7 @@ from datetime import datetime
@@ -108,7 +108,7 @@ index 689d023..6e437ba 100644
  
  from bottles.backend.globals import is_cpak
  from bottles.backend.models.config import BottleConfig
-@@ -130,9 +130,6 @@ class BottlesBottleRow(Adw.ActionRow):
+@@ -135,9 +135,6 @@ class BottlesBottleRow(Adw.ActionRow):
  
      def run_executable(self, *_args):
          """Display file dialog for executable"""
@@ -119,7 +119,7 @@ index 689d023..6e437ba 100644
              if response != Gtk.ResponseType.ACCEPT:
                  return
 diff --git a/bottles/frontend/views/new_bottle_dialog.py b/bottles/frontend/views/new_bottle_dialog.py
-index 02adeb2..cf3e938 100644
+index 9c0b1cd3..599cec99 100644
 --- a/bottles/frontend/views/new_bottle_dialog.py
 +++ b/bottles/frontend/views/new_bottle_dialog.py
 @@ -20,7 +20,7 @@ from gettext import gettext as _
@@ -131,7 +131,7 @@ index 02adeb2..cf3e938 100644
  from pathvalidate import sanitize_filename
  
  from bottles.backend.globals import is_cpak
-@@ -93,9 +93,7 @@ class BottlesNewBottleDialog(Adw.Dialog):
+@@ -94,9 +94,7 @@ class BottlesNewBottleDialog(Adw.Dialog):
          )
          # common variables and references
          self.window = GtkUtils.get_parent_window()
@@ -143,7 +143,7 @@ index 02adeb2..cf3e938 100644
  
          self.app = self.window.get_application()
 diff --git a/bottles/frontend/windows/window.py b/bottles/frontend/windows/window.py
-index 146a99e..d601630 100644
+index ba3c23a9..31db43df 100644
 --- a/bottles/frontend/windows/window.py
 +++ b/bottles/frontend/windows/window.py
 @@ -21,7 +21,7 @@ import webbrowser
@@ -153,9 +153,9 @@ index 146a99e..d601630 100644
 -from gi.repository import Adw, Gdk, Gio, GLib, Gtk, Xdp, XdpGtk4
 +from gi.repository import Adw, Gdk, Gio, GLib, Gtk, XdpGtk4
  
- from bottles.backend.globals import Paths
+ from bottles.backend.globals import Paths, is_cpak
  from bottles.backend.health import HealthChecker
-@@ -138,35 +138,6 @@ class BottlesWindow(Adw.ApplicationWindow):
+@@ -148,35 +148,6 @@ class BottlesWindow(Adw.ApplicationWindow):
              manager = Adw.StyleManager.get_default()
              manager.set_color_scheme(Adw.ColorScheme.FORCE_DARK)
  
