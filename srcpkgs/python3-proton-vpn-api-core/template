@@ -1,6 +1,6 @@
 # Template file for 'python3-proton-vpn-api-core'
 pkgname=python3-proton-vpn-api-core
-version=6.2.0
+version=6.3.0
 revision=1
 _protunver=2.2.1
 build_style=python3-pep517
@@ -16,7 +16,7 @@ license="GPL-3.0-or-later"
 homepage="https://github.com/ProtonVPN/python-proton-vpn-api-core"
 distfiles="https://github.com/ProtonVPN/python-proton-vpn-api-core/archive/refs/tags/v${version}.tar.gz
  https://github.com/ProtonVPN/protun/archive/refs/tags/v${_protunver}.tar.gz"
-checksum="967288b138bb22bcdb87d3bc758a9421953c146adedd8e9efbdc74684e1aa6af
+checksum="49ee1c47d8b60e90220086e29105ef99a5d1e94e401ef87b7ecc2aa50a70703a
  4bf7eab3255332ffd97e1906a79d048fddb0d1bc40b6caefb899de9106e322cc"
 skip_extraction="v${_protunver}.tar.gz"
 replaces="python3-proton-vpn-local-agent>=0"
