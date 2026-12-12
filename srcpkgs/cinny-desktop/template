@@ -1,8 +1,8 @@
 # Template file for 'cinny-desktop'
 pkgname=cinny-desktop
-version=4.12.8
+version=5.0.2
 revision=1
-_cinnyver=4.12.8
+_cinnyver=5.0.2
 archs="x86_64"
 hostmakedepends="nodejs cargo git pkg-config"
 makedepends="openssl-devel libwebkit2gtk41-devel"
@@ -12,8 +12,8 @@ license="AGPL-3.0-only"
 homepage="https://cinny.in/"
 distfiles="https://github.com/cinnyapp/cinny-desktop/archive/refs/tags/v${version}.tar.gz>cinny-desktop-v${version}.tar.gz
  https://github.com/cinnyapp/cinny/archive/refs/tags/v${_cinnyver}.tar.gz>cinny-v${version}.tar.gz"
-checksum="0a28a371b95a430517a1c1760268ddfac1de2c4e8d1a92f128f05ca2aed0f839
- 0c04303a9efddbc9ed0c3a33cb06068b5a6fb712d458f873f450a0ac8f937fb1"
+checksum="0a4fae0c7524c7f0e371c83d0ff5be957c9412215d9d4b787389c77010cf31c3
+ 1d543ef8c9678479bf3d6ae7d9379a941a9b70e7cc9f829a60d719cb08094be6"
 skip_extraction="cinny-v${version}.tar.gz"
 repository=noid-main
 
