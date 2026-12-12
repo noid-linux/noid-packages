@@ -1,6 +1,6 @@
 # Template file for 'proton-vpn-gtk-app'
 pkgname=proton-vpn-gtk-app
-version=4.20.0
+version=4.21.0
 revision=1
 build_style=python3-pep517
 hostmakedepends="python3-setuptools gettext"
@@ -12,7 +12,7 @@ maintainer="Naz <ndpm13@ch-naseem.com>"
 license="GPL-3.0-or-later"
 homepage="https://protonvpn.com/download-linux"
 distfiles="https://github.com/ProtonVPN/proton-vpn-gtk-app/archive/refs/tags/v${version}.tar.gz"
-checksum=e309ee7f3e2726bf31f9872d7ec9d396f87e45e9a8fa05be6a1e1f2ccbd91111
+checksum=77cadc446e35858c63b5404d23f82ad7956ecdd4a398a479d023d56f46e1f73f
 repository=noid-main
 
 post_install() {
