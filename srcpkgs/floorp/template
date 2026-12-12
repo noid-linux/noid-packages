@@ -1,6 +1,6 @@
 # Template file for 'floorp'
 pkgname=floorp
-version=12.21.4
+version=12.21.5
 revision=1
 archs="x86_64"
 short_desc="Firefox fork seeking balance between versatility, privacy and openness"
@@ -9,7 +9,7 @@ license="MPL-2.0"
 homepage="https://floorp.app/"
 changelog="https://blog.floorp.app/en/categories/release/"
 distfiles="https://github.com/Floorp-Projects/Floorp/releases/download/v${version}/floorp-linux-x86_64.tar.xz"
-checksum=e25db109d5cb43b848b6302fb1978c043288da94e02cea286fd34a92fedd74fb
+checksum=b1410d7612e472402e5718f04ae4e4ac6e8b667528d5f00e54bd096b51b595d8
 nostrip=yes
 repository=noid-main
 
