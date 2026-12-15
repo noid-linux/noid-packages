@@ -3,8 +3,8 @@
 # remove_outdated.sh
 
 fetch_existing_packages() {
-	xbps-query --repository="$BASEURL/$1" -RsiM "*" |
-		awk '{ print $2".x86_64.xbps" }'
+	gh release view -R noid-linux/xbps-repo --json assets -q '.[].[].name' $1 |
+		rg '\.xbps$'
 }
 
 for subrepo in $(ls -1 xbps-repo); do
@@ -14,7 +14,7 @@ for subrepo in $(ls -1 xbps-repo); do
 	fi
 
 	for epkg in $(fetch_existing_packages $subrepo); do
-		if rg ^"$(sed 's/\(.*\)-.*/\1/' <<< $epkg)"$ <(ls -1 xbps-repo/$subrepo/*.xbps | sed 's/\(.*\)-.*/\1/'); then
+		if rg ^"$(sed 's/\(.*\)-.*/\1/' <<< $epkg)"$ <(basename -a xbps-repo/$subrepo/*.xbps | sed 's/\(.*\)-.*/\1/'); then
 			gh release delete-asset $subrepo $epkg -y \
 			   -R noid-linux/xbps-repo
 
