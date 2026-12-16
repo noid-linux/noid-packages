@@ -1,6 +1,6 @@
 # Template file for 'go-task'
 pkgname=go-task
-version=3.54.0
+version=3.55.0
 revision=1
 archs="x86_64"
 build_style=go
@@ -12,7 +12,7 @@ license="MIT"
 homepage="https://taskfile.dev"
 changelog="https://github.com/go-task/task/raw/refs/heads/main/CHANGELOG.md"
 distfiles="https://github.com/go-task/task/archive/refs/tags/v${version}.tar.gz"
-checksum=d9e92770c2c18f135701431d04bb24fb77b5f13464699683892bdfc0b26f2eb8
+checksum=46dd88f70bfb2bb5592a535c3dc59a8f05c7422ef26ccc17b59bef758b16633b
 make_check_pre="env CGO_ENABLED=0"
 repository=noid-main
 
