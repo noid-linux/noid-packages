@@ -1,8 +1,8 @@
 # Template file for 'megasync'
 pkgname=megasync
-version=6.7.1.0
+version=7.0.1.0
 revision=1
-_sdkver="10.21.1"
+_sdkver="10.23.0"
 archs="x86_64"
 build_style=cmake
 configure_args="
@@ -19,11 +19,9 @@ configure_args="
  -Wno-dev
  -DCMAKE_EXE_LINKER_FLAGS=-licui18n"
 hostmakedepends="pkg-config"
-makedepends="crypto++-devel libsodium-devel sqlite-devel libcurl-devel
- icu-devel libmediainfo-devel libuv-devel readline-devel qt5-devel
- qt5-declarative-devel qt5-tools-devel qt5-x11extras-devel
- qt5-svg-devel libaio-devel"
-depends="hicolor-icon-theme qt5-quickcontrols2 qt5-graphicaleffects"
+makedepends="icu-devel qt6-base-devel crypto++-devel libsodium-devel
+ libcurl-devel libmediainfo-devel libuv-devel readline-devel
+ qt6-declarative-devel qt6-svg-devel qt6-tools-devel qt6-scxml-devel"
 short_desc="Easy automated syncing between your computers and your MEGA Cloud Drive"
 maintainer="Naz <ndpm13@ch-naseem.com>"
 license="custom:MEGA-Limited-Code-Review-Licence"
@@ -31,8 +29,8 @@ homepage="https://mega.io"
 changelog="https://github.com/meganz/MEGAsync/releases"
 distfiles="https://github.com/meganz/MEGAsync/archive/refs/tags/v${version}_Linux.tar.gz
  https://github.com/meganz/sdk/archive/refs/tags/v${_sdkver}.tar.gz"
-checksum="3ae0e0bc667eb7a850a1215725459f907a4cdee059d07c0ce78fd8d3beef1d6c
- 47f37912dfe86558b5be52b49e5292dec4bd00c551561943b5385723470e432d"
+checksum="2086a6ff459724e0a2d7930824caae5e0c3605167c4898d5bfe844efa2fe2352
+ c47d30d3855ef47eab7bdd98d343ae7cf6b7047c3ea6d5e0aecfc25f0c19ce53"
 skip_extraction="v${_sdkver}.tar.gz"
 repository=noid-main
 
