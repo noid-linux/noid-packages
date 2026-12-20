@@ -1,6 +1,6 @@
 # Template file for 'pelagica-desktop'
 pkgname=pelagica-desktop
-version=4.18.0
+version=4.19.0
 revision=1
 archs="x86_64"
 hostmakedepends="go-task go pnpm pkg-config"
@@ -13,7 +13,7 @@ license="GPL-3.0-or-later"
 homepage="https://pelagica.app/"
 changelog="https://github.com/PelagicaApp/pelagica/releases"
 distfiles="https://github.com/PelagicaApp/pelagica/archive/refs/tags/${version}.tar.gz"
-checksum=017087ca0dfb809d83282fe7f072f41f55b563cfb4d06574302f77a026df54c0
+checksum=601768849c905ca33a2e72bed082c4450c225f66cf68ed112223dd5d2d796cf8
 nopie=yes
 repository=noid-main
 
