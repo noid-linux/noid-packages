@@ -1,7 +1,7 @@
 # Template file for 'ly'
 pkgname=ly
-version=1.5.0
-revision=2
+version=1.5.1
+revision=1
 archs="x86_64"
 hostmakedepends="zig-0.17 pkg-config"
 makedepends="pam-devel libxcb-devel"
@@ -11,7 +11,7 @@ maintainer="Naz <ndpm13@ch-naseem.com>"
 license="WTFPL"
 homepage="https://codeberg.org/fairyglade/ly"
 distfiles="https://codeberg.org/fairyglade/ly/archive/v${version}.tar.gz"
-checksum=115a7f7fb281803ca7f9e0ddbdf76834a53f7fa6bc702d766d03772ce1976dc3
+checksum=b94519a010da8ee395a588e3ec855eb7129d2317bbe9c40b8d7ff4aebd9af3a1
 conf_files="
  /etc/ly/config.ini
  /etc/pam.d/ly
