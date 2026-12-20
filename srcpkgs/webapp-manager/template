@@ -1,6 +1,6 @@
 # Template file for 'webapp-manager'
 pkgname=webapp-manager
-version=1.4.9
+version=1.4.10
 revision=1
 archs="x86_64"
 hostmakedepends="tar xz"
@@ -12,7 +12,7 @@ maintainer="Naz <ndpm13@ch-naseem.com>"
 license="GPL-3.0-or-later"
 homepage="https://github.com/linuxmint/webapp-manager"
 distfiles="https://github.com/linuxmint/webapp-manager/releases/download/master.mint27/packages.tar.gz"
-checksum=c28bf5646a91a37ccbb01d2a77aa66004d5633dd5a35cb7f289f4fa57afdc223
+checksum=5ecc91d6969f097e8fb8f3b351bab4fd179ea94532b318e7f4116bb166adc29d
 nostrip=yes
 repository=noid-main
 
