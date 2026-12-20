@@ -1,6 +1,6 @@
 # Template file for 'brave'
 pkgname=brave
-version=1.101.63
+version=1.101.67
 revision=1
 archs="x86_64"
 depends="vulkan-loader"
@@ -11,8 +11,8 @@ homepage="https://brave.com"
 changelog="https://raw.githubusercontent.com/brave/brave-browser/refs/heads/master/CHANGELOG_DESKTOP.md"
 distfiles="https://github.com/brave/brave-browser/releases/download/v${version}/brave-browser_${version}_amd64.deb
  https://github.com/brave/brave-browser/releases/download/v${version}/brave-origin_${version}_amd64.deb"
-checksum="8db33b1a10e22976d1f5fd5f10de43c9b9c8dc45a2de7fcd271e20e6de650396
- c4bafb42bc159ee495e134259b329d637c2fbd2e5d2cf5861b86317eb5f9f648"
+checksum="2c065f91a147dd2aedda38e45e29d485a11bbf1f50f41e64407b4f4075496a36
+ 7b4a8c544d433775e30e58d927f31e964e7b098b60b8cad0f1e84f234a6e8486"
 replaces="brave-browser>=0"
 nostrip=yes
 skiprdeps="
