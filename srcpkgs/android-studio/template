@@ -1,8 +1,8 @@
 # Template file for 'android-studio'
 pkgname=android-studio
-version=2026.2.3.6
+version=2026.2.3.7
 revision=1
-_version_description="rabbit3"
+_version_description="rabbit3-patch1"
 archs="x86_64"
 hostmakedepends="tar"
 depends="libbsd"
@@ -12,7 +12,7 @@ license="Apache-2.0"
 homepage="https://developer.android.com/studio/"
 changelog="https://developer.android.com/studio/releases/"
 distfiles="https://edgedl.me.gvt1.com/android/studio/ide-zips/${version}/android-studio-${_version_description}-linux.tar.gz"
-checksum=bf835cefceb7caaa38666d89b67b6b2502cd75e33f0d7e1c39a33b5f349f0889
+checksum=f2f7667e61226e0550d41f3382cd3da68774464b99146d5daa2e744bfda9cad9
 repository=noid-nonfree
 restricted=yes
 python_version=3
