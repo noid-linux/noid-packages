@@ -1,6 +1,6 @@
 # Template file for 'thorium-browser-avx2'
 pkgname=thorium-browser-avx2
-version=158.0.8127.41
+version=159.0.8154.74
 revision=1
 archs="x86_64"
 depends="vulkan-loader"
@@ -11,7 +11,7 @@ homepage="https://thorium.rocks/"
 changelog="https://github.com/gz83/thorium/releases/"
 distfiles="https://github.com/gz83/thorium/releases/download/M${version}/thorium-browser_${version}_AVX2.zip
  https://raw.githubusercontent.com/gz83/thorium/refs/tags/M${version}/LICENSE.md"
-checksum="3ebbf9dd0d4b9e48426c3152a1c1806478d3efba51827960384ab796ffb9c9ef
+checksum="a274fc66935a4454474e8117148ec4f2f2dd2a275ac0e0d47347a4a51fb17aac
  1d43c681d483ed1bf2e88507be7368eea8d1dedc503d39b8e17e701d0be00fe2"
 skip_extraction="LICENSE.md"
 nostrip=yes
