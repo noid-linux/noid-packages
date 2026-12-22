@@ -1,14 +1,15 @@
 # Template file for 'bottles'
 pkgname=bottles
 version=67.12
-revision=1
+revision=2
 archs="x86_64"
 build_style=meson
 hostmakedepends="gettext blueprint-compiler pkg-config
  gtk4-update-icon-cache desktop-file-utils"
 makedepends="glib-devel gtk4-devel libadwaita-devel"
 depends="python3-chardet python3-icoextract python3-pathvalidate
- python3-curl python3-patool python3-yara vkbasalt-cli freetype"
+ python3-curl python3-patool python3-yara vkbasalt-cli freetype
+ python3-Markdown"
 short_desc="Run Windows software and games on Linux"
 maintainer="Naz <ndpm13@ch-naseem.com>"
 license="GPL-3.0-only"
